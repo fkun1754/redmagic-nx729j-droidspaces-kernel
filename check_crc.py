@@ -6,8 +6,7 @@ import os
 import subprocess
 import sys
 
-VENDOR = os.environ.get("MODS_DIR",
-                        "/mnt/d/Program/Codex/2026-10-14/w/work/vendor_mods")
+VENDOR = os.environ.get("MODS_DIR", "./vendor_mods")
 DEFAULT_SYMVERS = "/root/kb/ack/Module.symvers"
 
 
